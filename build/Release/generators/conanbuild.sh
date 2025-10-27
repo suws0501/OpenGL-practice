@@ -1,0 +1,1 @@
+. "/home/bao/Desktop/Projects/OpenGL-practice/build/Release/generators/conanbuildenv-release-x86_64.sh"
